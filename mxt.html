@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tết Nguyên Đán - Hương Vị Truyền Thống</title>
+    <style>
+      /* Thiết lập chung */
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        margin: 0;
+        padding: 0;
+        background-color: #dcb2b2;
+        color: #333;
+      }
+
+      /* Phần tiêu đề đầu trang (Header) */
+      header {
+        background-color: #b71c1c;
+        color: #ffd700;
+        text-align: center;
+        padding: 2rem 1rem;
+        border-bottom: 5px solid #ffd700;
+      }
+
+      header h1 {
+        margin: 0;
+        font-size: 2.5rem;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+      }
+
+      header p {
+        font-size: 1.2rem;
+        margin-top: 10px;
+        color: #fff;
+      }
+
+      /* Phần nội dung chính */
+      .container {
+        max-width: 90%;
+        margin: 2rem auto;
+        padding: border-box;
+      }
+
+      .section {
+        background: #ffffff;
+        padding: 20px;
+        margin-bottom: 25px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        border-left: 5px solid #d32f2f;
+      }
+
+      h2 {
+        color: #b71c1c;
+        border-bottom: 2px solid #ffe082;
+        padding-bottom: 5px;
+        margin-top: 0;
+      }
+
+      /* Định dạng hình ảnh đơn */
+      .image-box {
+        text-align: center;
+        margin: 15px 0;
+      }
+
+      .image-box img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+      }
+
+      /* Định dạng thư viện ảnh (Gallery) */
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 15px;
+        margin-top: 15px;
+      }
+
+      .gallery img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover; /* Giúp ảnh không bị méo */
+        border-radius: 8px;
+        object-position: center 30%;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        transition: transform 0.3s;
+      }
+
+      .gallery img:hover {
+        transform: scale(1.03);
+      }
+
+      .caption {
+        font-style: italic;
+        font-size: 0.9rem;
+        color: #666;
+        margin-top: 5px;
+        text-align: center;
+      }
+
+      /* Định dạng danh sách nhạc Tết */
+      .music-list {
+        list-style: none;
+        padding: 0;
+      }
+
+      .music-list li {
+        background-color: #fff8e1;
+        margin-bottom: 10px;
+        padding: 12px 15px;
+        border-radius: 6px;
+        border-left: 4px solid #ffb300;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .music-list a {
+        text-decoration: none;
+        color: #b71c1c;
+        font-weight: bold;
+      }
+
+      .music-list a:hover {
+        text-decoration: underline;
+        color: #d32f2f;
+      }
+
+      .music-tag {
+        font-size: 0.85rem;
+        background-color: #b71c1c;
+        color: #ffd700;
+        padding: 3px 8px;
+        border-radius: 12px;
+      }
+
+      /* Phần chân trang (Footer) */
+      footer {
+        text-align: center;
+        padding: 1.5rem;
+        background-color: #b71c1c;
+        color: #fff;
+        margin-top: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Chào Xuân Mới - Tết Nguyên Đán</h1>
+      <p>Nét đẹp văn hóa truyền thống ngàn đời của dân tộc Việt Nam</p>
+    </header>
+
+    <div class="container">
+      <!-- Đoạn 1: Ý nghĩa ngày Tết -->
+      <div class="section">
+        <h2>1. Ý Nghĩa Của Ngày Tết</h2>
+        <p>
+          <b
+            >Tết Nguyên Đán, hay còn gọi là Tết Cả, Tết Ta, là lễ hội lớn nhất
+            và quan trọng nhất trong năm của người Việt Nam. Đây không chỉ là
+            thời khắc chuyển giao giữa năm cũ và năm mới theo âm lịch, mà còn là
+            dịp để mỗi người con xa quê trở về đoàn tụ bên gia đình, tưởng nhớ
+            tổ tiên và cầu chúc cho một năm mới bình an, may mắn, tài lộc.</b
+          >
+        </p>
+        <div class="image-box">
+          <img
+            src="./y-nghia-hoa-dao-ngay-tet-4-16720506881661530653234-1672070835540-1672070836369606499202.webp"
+            alt="Hoa đào ngày Tết"
+          />
+          <p class="caption">Sắc hoa đào, hoa mai báo hiệu mùa xuân đang về.</p>
+        </div>
+      </div>
+
+      <!-- Đoạn 2: Ẩm thực ngày Tết -->
+      <div class="section">
+        <h2>2. Ẩm Thực Truyền Thống</h2>
+        <p>
+          <b
+            >Nhắc đến Tết là nhắc đến mâm cỗ đầy đặn và ấm cúng. Ở miền Bắc
+            không thể thiếu bánh chưng xanh vuông vức tượng trưng cho đất, dưa
+            hành, giò lụa và thịt đông. Trong khi đó, miền Nam lại nổi bật với
+            bánh tét hình trụ, thịt kho hột vịt nước dừa và canh khổ qua nhồi
+            thịt với mong muốn mọi khổ cực của năm cũ sẽ qua đi.</b
+          >
+        </p>
+        <div class="image-box">
+          <img src="./mam-cung-mien-bac-dep.jpg" />
+          <p class="caption">
+            Không khí rực rỡ và ấm áp trong những ngày đầu năm mới.
+          </p>
+        </div>
+      </div>
+
+      <!-- Đoạn 3: Phong tục ngày Tết -->
+      <div class="section">
+        <h2>3. Những Phong Tục Đẹp</h2>
+        <p>
+          <b
+            >Trong những ngày đầu năm, người Việt có nhiều phong tục tốt đẹp
+            như: xông đất đầu năm, chúc Tết ông bà cha mẹ, mừng tuổi (lì xì) cho
+            trẻ nhỏ với những phong bao đỏ thắm, và đi lễ chùa cầu bình an. Tất
+            cả tạo nên một bức tranh văn hóa vô cùng đặc sắc và giàu tình
+            cảm.</b
+          >
+        </p>
+        <img
+          src="./li_xi_tet_4_63495d69d0.jpg"
+          alt="Phong tục ngày Tết"
+          style="width: 100%; border-radius: 8px; margin-top: 10px"
+        />
+      </div>
+
+      <!-- Phần mới: Thư viện ảnh Tết -->
+      <div class="section">
+        <h2>4. Bộ Sưu Tập Ảnh Sắc Xuân</h2>
+        <div class="gallery">
+          <div>
+            <img src="./pháo hoa ngày tết.jpg" alt="Pháo hoa giao thừa" />
+            <p class="caption">Pháo hoa rực rỡ đêm giao thừa</p>
+          </div>
+          <div>
+            <img
+              src="./tp-mau-co-anh-4-1771243619896-1771243620104950018132.webp"
+              alt="Đèn lồng đỏ"
+            />
+            <p class="caption">Phố phường rực đỏ đèn lồng</p>
+          </div>
+          <div>
+            <img src="./lì xì tết.webp" alt="Bao lì xì đỏ" />
+            <p class="caption">Phong bao lì xì may mắn</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Phần mới: Nhạc Tết -->
+      <div class="section">
+        <h2>5. Tuyển Tập Nhạc dọn nhà ngày Tết Hay Nhất</h2>
+
+        <ul class="music-list">
+          <li>
+            <a
+              href="https://www.youtube.com/watch?v=XkcwLQL6Whc&list=RDXkcwLQL6Whc&start_radio=1"
+              target="_blank"
+              >🎵 NHẠC TREND TIKTOK REMIX 2026 | NONSTOP VIỆT MIX 2026 BASS CỰC
+              MẠNH | NHẠC TRẺ REMIX HAY NHẤT 2026</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://www.youtube.com/watch?v=YFd-gZ_lP_E&list=RDYFd-gZ_lP_E&start_radio=1"
+              target="_blank"
+              >🎵 Mixtape List nhạc Remix Hot J97
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.youtube.com/watch?v=3jqk6M6gHlo&list=RD3jqk6M6gHlo&start_radio=1"
+              target="_blank"
+              >🎵 THÀNH ĐÔ X THƯƠNG NHAU ĐẾN THẾ REMIX HOT TIKTOK - NHẠC REMIX
+              HOT TREND TIKTOK 2026</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://www.youtube.com/watch?v=aX2FFXydK0c&list=RDaX2FFXydK0c&start_radio=1"
+              target="_blank"
+              >🎵Nhạc Tết 2027 - LK Nhạc Xuân 2027 Remix HOT NHẤT Nghe Là Thấy
+              Tết Đến - Đón Xuân Đinh Mùi 2027
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.youtube.com/watch?v=XgZPZ7P70dM&list=RDXgZPZ7P70dM&start_radio=1"
+              target="_blank"
+              >🎵 Playlist Dangrangto🌵</a
+            >
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <footer>
+      <p>
+        © 2027 - Trang web chào mừng Tết Nguyên Đán. Chúc Mừng Năm Mới - An
+        Khang Thịnh Vượng!
+      </p>
+      <p>Ngọc Ánh 12A2</p>
+    </footer>
+  </body>
+</html>
